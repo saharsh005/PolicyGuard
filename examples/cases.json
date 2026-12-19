@@ -1,0 +1,20 @@
+[
+  {
+    "id": "supported",
+    "reference": "Customers can return unused products within 30 days of purchase with the original receipt.",
+    "answer": "Customers can return unused products within 30 days of purchase if they provide the original receipt.",
+    "expected": "SUPPORTED"
+  },
+  {
+    "id": "unsupported",
+    "reference": "Customers can return unused products within 30 days of purchase.",
+    "answer": "Customers receive a full refund and free replacement for every returned product.",
+    "expected": "UNSUPPORTED"
+  },
+  {
+    "id": "mixed",
+    "reference": "Customers can return unused products within 30 days of purchase.",
+    "answer": "Customers can return unused products within 30 days of purchase and receive a free replacement.",
+    "expected": "PARTIALLY_SUPPORTED"
+  }
+]
