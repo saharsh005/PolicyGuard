@@ -1,5 +1,7 @@
 # PolicyGuard
 
+For the optional CPU NLI branch, setup and measured comparisons see [EXPERIMENT.md](EXPERIMENT.md).
+
 A support assistant can quote a return window correctly and still promise an invented benefit. PolicyGuard checks each answer sentence against a supplied policy and shows the evidence behind its verdict. It checks consistency with that document, which may itself be wrong.
 
 ## Run locally
