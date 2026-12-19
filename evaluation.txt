@@ -1,0 +1,31 @@
+dev1|S|Pets are welcome.|Animals kept as pets are allowed.
+dev2|U|Parking is free.|Breakfast is free.
+dev3|U|Delivery takes 4 days.|Delivery takes 8 days.
+dev4|P|Members earn points.|Members earn points and receive gifts.
+exact|S|Orders ship on Friday.|Orders ship on Friday.
+permission|S|Customers may cancel orders.|Customers are allowed to cancel orders.
+refund|S|Customers receive refunds.|Buyers are reimbursed.
+fee|S|Delivery is free.|There is no charge for shipping.
+passive|S|The store pays the courier.|The courier is paid by the store.
+vocabulary|S|Purchases are final.|Items cannot be returned after purchase.
+access|S|Only members can enter.|Membership is required for entry.
+written|S|Refunds are issued within five days.|Refunds are issued within 5 days.
+duration|S|Delivery takes one week.|Delivery takes seven days.
+number|U|Delivery takes 30 days.|Delivery takes 60 days.
+unit|U|Processing takes 5 hours.|Processing takes 5 days.
+negation|U|Customers cannot cancel orders.|Customers can cancel orders.
+condition|U|Customers can return items only with a receipt.|Customers can return items.
+obligation|U|Members may renew online.|Members must renew online.
+reverse|U|Buyers pay sellers.|Sellers pay buyers.
+unrelated|U|Members earn points.|The shop offers parking.
+invented|U|Customers can return products.|Customers receive free replacements.
+mixed|P|Members earn points.|Members earn points and receive free meals.
+mixed2|P|Customers may cancel orders.|Customers are allowed to cancel orders and receive a bonus.
+both|S|Members earn points. Members receive discounts.|Members earn points and receive discounts.
+neither|U|Members earn points.|Members receive meals and get free parking.
+context|U|Customers can return items. A receipt is required.|Customers can return items.
+conflict|U|Pets are allowed. Pets are not allowed.|Pets are allowed.
+deadline|U|Claims must be filed before delivery.|Claims must be filed after delivery.
+mixed3|P|Delivery takes two days. Shipping costs $6.|Delivery takes two days and shipping costs $9.
+condition2|U|Refunds are available if the seal is intact.|Refunds are available.
+list|S|Bring identification and a receipt.|Bring identification and a receipt.
